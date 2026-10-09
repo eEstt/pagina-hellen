@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# next.js build
+.next/
+
+# environment variables
+.env*.local
+
+# macOS
+.DS_Store
+
+# vercel local config
+.vercel/
